@@ -1,0 +1,9 @@
+{
+  "name": "ai-interview-system",
+  "version": "2.0.0",
+  "private": true,
+  "description": "AI Interview System - zero-dependency, locally runnable academic project",
+  "main": "src/server.js",
+  "scripts": {"start": "node src/server.js", "test": "node test/smoke-test.js"},
+  "engines": {"node": ">=18"}
+}

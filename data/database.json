@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "812c26f6-8073-4df8-aaea-ff6e118f2879",
+      "name": "System Administrator",
+      "email": "admin@interviewai.demo",
+      "password": "664dc4d9e2c834403d3666fd99d4c303:f189580e1f30e6c7702f20d17ff074a82481afe56fa6696845f3a33c361ee2cf9ea06dc7107547af08f381e5ddaa9cac383741f3c049018b0d0777320d4f6b9e",
+      "role": "admin",
+      "createdAt": "2026-11-27T22:55:06.917Z"
+    },
+    {
+      "id": "35d3defd-3763-48d9-b411-a9e899ce93d6",
+      "name": "Raju",
+      "email": "rajucse725@gmail.com",
+      "password": "10e8ae24f1b5e5610bff8de4879afcb7:9fc56459ada236aaa168a05eb5a62174059380d0773ab0a8e7c49a8521e1952f7f2c1710f941213d819d1215007d22f62124d2c14a486612dcfd2e6a56a1c4fc",
+      "role": "user",
+      "createdAt": "2026-11-27T22:56:05.402Z"
+    }
+  ],
+  "interviews": [
+    {
+      "id": "a3a24a49-e3a2-4bc5-a209-926ed4f3f4f5",
+      "userId": "35d3defd-3763-48d9-b411-a9e899ce93d6",
+      "roleTitle": "student",
+      "interviewType": "General",
+      "difficulty": "Beginner",
+      "questions": [
+        {
+          "question": "What are the most important skills and concepts someone needs to succeed as a student?",
+          "answer": "raju",
+          "score": 2,
+          "feedback": "Your answer is quite short. Add a clear explanation and a specific example."
+        },
+        {
+          "question": "Tell me about yourself and the experiences that are most relevant to this opportunity.",
+          "answer": "hasan",
+          "score": 2,
+          "feedback": "Your answer is quite short. Add a clear explanation and a specific example."
+        },
+        {
+          "question": "What are your greatest strengths, and how have you demonstrated them?",
+          "answer": "rakibul",
+          "score": 2,
+          "feedback": "Your answer is quite short. Add a clear explanation and a specific example."
+        }
+      ],
+      "status": "completed",
+      "createdAt": "2026-11-27T22:56:24.554Z",
+      "updatedAt": "2026-11-27T22:56:55.599Z",
+      "totalScore": 20,
+      "overallFeedback": "This practice evaluation is based on answer completeness and clarity indicators. Review each suggestion, add specific examples, and practice explaining your reasoning. For expert AI-generated feedback, configure a valid Gemini API key."
+    }
+  ]
+}

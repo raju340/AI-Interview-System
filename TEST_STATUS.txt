@@ -1,0 +1,34 @@
+AI INTERVIEW SYSTEM - LOCAL TEST REPORT
+Build: 2.0.0
+
+RESULT: PASS - automated local HTTP integration smoke test
+
+Passed checks:
+1. Server starts on Node.js 22.16.0.
+2. Landing page is served successfully.
+3. Health endpoint returns OK.
+4. Student registration succeeds.
+5. Duplicate email registration is rejected.
+6. Authenticated profile endpoint works.
+7. Interview generation works in built-in local fallback mode.
+8. Interview history and detail endpoints work.
+9. Answer submission returns scores and feedback.
+10. Duplicate submission is rejected.
+11. A student cannot access the admin endpoint.
+12. Demo administrator login works.
+13. Admin overview returns correct counts.
+14. Invalid authentication token is rejected.
+15. JavaScript syntax checks pass for server and frontend.
+
+TEST COMMAND: npm test
+
+LIMITATIONS (not claimed as passed):
+- Live Gemini API behavior was not tested because no user API key was supplied. The built-in local question bank and practice-scoring fallback were tested instead. Gemini failures are configured to fall back to the local workflow.
+- Public hosting / Render deployment was not tested.
+- Browser automation of every visual interaction was not completed. API integration flows and static page delivery were tested.
+- Local JSON database is suitable for a classroom demo on one machine. It is not recommended for concurrent multi-instance production hosting.
+
+DEMO ADMIN:
+Email: admin@interviewai.demo
+Password: Admin@12345
+Change this password and set a strong JWT_SECRET before any public deployment.
